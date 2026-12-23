@@ -1,5 +1,7 @@
 # Flair
 
+**See and control your Flair vents from your eisy, and hear when one goes dead with a flat battery.**
+
 Connects your Flair smart vents, rooms and home settings to the eisy through Flair's official cloud API. Your Flair devices must already be set up in the Flair app. This plugin does not talk to the vents directly; everything goes through Flair's cloud, so it needs internet and a Flair account.
 
 **Warning, please read:** the vent nodes can open and close your vents. Closing too many can stress your heating and cooling system, so keep enough of them open. Flair's own schedules may move a vent again after you change it. The plugin asks Flair for updates every few minutes on purpose, to stay inside Flair's limits. This is not an official Flair product.

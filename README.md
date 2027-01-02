@@ -2,8 +2,6 @@
 
 NEW in 4.1: Now supports UD Mobile and Alexa direct alerts (requires the [Alexa Devices plugin](https://github.com/macjeff/alexa-devices-eisy)).
 
-**See and control your Flair vents from your eisy, and hear when one goes dead with a flat battery.**
-
 Connects your Flair smart vents, rooms and home settings to the eisy through Flair's official cloud API. Your Flair devices must already be set up in the Flair app. This plugin does not talk to the vents directly; everything goes through Flair's cloud, so it needs internet and a Flair account.
 
 **Warning, please read:** the vent nodes can open and close your vents. Closing too many can stress your heating and cooling system, so keep enough of them open. Flair's own schedules may move a vent again after you change it. The plugin asks Flair for updates every few minutes on purpose, to stay inside Flair's limits. This is not an official Flair product.
@@ -91,8 +89,12 @@ The plugin asks Flair for updates every few minutes and reuses its access token 
 
 ## Changelog
 
-### 4.1.1 - 2026-12-30
-- New: the Echo for Alexa alerts can be chosen by its name or its number, and the Alexa instructions are rewritten step by step.
+### 4.1.2 - 2027-01
+- Much lighter on your eisy: Flair now sends a value only when it changed. Before, every value of every room and vent was re-sent on each check (about 370 updates every 90 seconds on a home with 17 vents); now a quiet home sends a handful. Nothing you see or use in programs changes.
+
+### 4.1.0 and 4.1.1 - 2026-12
+- Direct UD Mobile and Alexa alerts for vents going offline, low vent batteries and a lost connection to Flair (off until turned on; Alexa needs the Alexa Devices plugin).
+- The Echo for Alexa alerts can be chosen by its name or its number.
 
 ### 4.0.0 - 2026-12
 - Rebuilt for the new eisy, now maintained by macjeff.
